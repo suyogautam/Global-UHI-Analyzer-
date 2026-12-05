@@ -42,7 +42,7 @@ from shapely.geometry import shape as shp_shape, Point as shp_Point
 # Page & UI
 # ----------------------------
 st.set_page_config(page_title="Urban Heat Island Analyzer", page_icon="🌡️", layout="wide")
-st.title("Surface Urban Heat Island (SUHI) Analyzer – Landsat + MODIS")
+st.title("UHI Analyzer – Surface Urban Heat Island Analysis with Landsat + MODIS")
 st.caption(
     "Landsat (30 m) or MODIS (1 km) · hottest month or seasonal mean per year · "
     "NDVI, NDMI, NDBI, LST, SUHI · trend analysis with Sen’s slope & Mann–Kendall · "
